@@ -1,0 +1,1 @@
+The three JavaScript files in this directory come from [swissmarley/TurboKart, src/kart](https://github.com/swissmarley/TurboKart/tree/8268550332ea5b2e18e7f1df0d4668e819ec7f0c/src/kart) at commit 8268550332ea5b2e18e7f1df0d4668e819ec7f0c. That snapshot contains no standalone license file.

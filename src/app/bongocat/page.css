@@ -1,0 +1,16 @@
+.bc-stage { position: relative; display: grid; place-items: center; background: #dbebe6; margin-top: 20px; overflow: hidden; }
+.bc-stage img { display: block; width: min(100%,560px); height: auto; }
+.bc-stage a { position: absolute; right: 12px; top: 12px; padding: 9px; color: #334d46; background: #f5faf8; border-radius: 4px; }
+.bc-modes, .bc-sections, .bc-pack, .bc-raw > div, .bc-raw a { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.bc-modes { justify-content: center; padding: 12px 0; background: #202423; }
+.bc-modes button { display: inline-flex; align-items: center; gap: 6px; padding: 7px 12px; border-radius: 4px; }
+.bc-modes button[aria-pressed=true] { background: #394d43; color: #d0efd9; }
+.bc-sections { margin-top: 20px; border-bottom: 1px solid var(--border); }
+.bc-sections button { padding: 9px 10px; color: #aeb2b4; border-bottom: 2px solid transparent; }
+.bc-sections button[aria-pressed=true] { color: #ffcbab; border-color: #eaa781; }
+.bc-pack { margin: 14px 0; gap: 16px; }
+.bc-pack select { max-width: 100%; background: #242627; border: 1px solid var(--border); padding: 6px; }
+.bc-raw { margin: 18px 0; }
+.bc-raw summary { cursor: pointer; padding: 10px 0; }
+.bc-raw > div { justify-content: space-between; padding: 6px 0; }
+.bc-library .gd-thumb img, .bc-library .gd-preview img { image-rendering: auto; }

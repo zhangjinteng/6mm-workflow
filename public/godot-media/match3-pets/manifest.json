@@ -1,0 +1,50 @@
+{
+  "repo": "immane/match3-pets",
+  "revision": "aa84fd8a264f847e8b0df64a4ed6d8468ca8d3a5",
+  "files": [
+    "assets/textures/pets/cat_1_sheet.png",
+    "assets/images/bg.jpg",
+    "assets/images/gacha_bg.jpg",
+    "assets/images/game_bg.jpg",
+    "assets/images/pets_bg.jpg",
+    "assets/textures/cats/cat_blue.svg",
+    "assets/textures/cats/cat_green.svg",
+    "assets/textures/cats/cat_purple.svg",
+    "assets/textures/cats/cat_red.svg",
+    "assets/textures/cats/cat_yellow.svg",
+    "assets/textures/pets/bunny_1_sheet.png",
+    "assets/textures/pets/cat_2_sheet.png",
+    "assets/textures/pets/dog_1_sheet.png",
+    "assets/textures/pets/duck_1_sheet.png",
+    "docs/images/preview-0.10-1.jpg",
+    "docs/images/preview-0.10-2.jpg",
+    "docs/images/preview-0.20-2.jpg",
+    "docs/images/preview-0.20-3.jpg",
+    "assets/audio/button_hover.wav",
+    "assets/audio/cascade.wav",
+    "assets/audio/clear.wav",
+    "assets/audio/combo.wav",
+    "assets/audio/game_over.wav",
+    "assets/audio/match_0.wav",
+    "assets/audio/match_1.wav",
+    "assets/audio/match_2.wav",
+    "assets/audio/reshuffle.wav",
+    "assets/audio/score_tick.wav",
+    "assets/audio/special_spawn.wav",
+    "assets/audio/swap.wav",
+    "assets/audio/swap_invalid.wav",
+    "assets/audio/tile_deselect.wav",
+    "assets/audio/tile_select.wav",
+    "assets/audio/ui_click.wav"
+  ],
+  "notices": [
+    {
+      "path": "LICENSE",
+      "file": "notes/LICENSE.txt"
+    },
+    {
+      "path": "README.md",
+      "file": "notes/README.md.txt"
+    }
+  ]
+}

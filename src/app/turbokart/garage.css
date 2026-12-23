@@ -1,0 +1,278 @@
+.kart-gallery {
+  width: 100%;
+  max-width: 1580px;
+  margin: 0 auto;
+  padding: clamp(16px, 3vw, 50px);
+  color: #eceeee;
+}
+.kart-heading,
+.kart-stagebar,
+.kart-stagefoot,
+.kart-spec-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.kart-heading {
+  margin-bottom: 24px;
+}
+.kart-heading p {
+  font: italic 700 14px system-ui;
+  color: #ffbc77;
+}
+.kart-heading h1 {
+  font-size: clamp(26px, 3vw, 39px);
+  letter-spacing: -0.04em;
+}
+.kart-heading a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #bdc1c7;
+}
+.kart-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(236px, 290px);
+  gap: 18px;
+  align-items: start;
+}
+.kart-stage,
+.kart-panel {
+  border: 1px solid #3a3b40;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #1d1e21;
+}
+.kart-stagebar,
+.kart-stagefoot {
+  padding: 12px 16px;
+}
+.kart-stagebar [role="group"] {
+  display: flex;
+  gap: 4px;
+}
+.kart-stage button,
+.kart-panel button {
+  border: 1px solid transparent;
+  border-radius: 5px;
+  line-height: 1.4;
+}
+.kart-stagebar button {
+  background: transparent;
+  padding: 6px 10px;
+  color: #acb2ba;
+}
+.kart-stagebar button[aria-pressed="true"] {
+  background: #3b3c40;
+  color: white;
+  border-color: #545457;
+}
+.kart-stagebar button:hover,
+.kart-roster button:hover {
+  background: #303137;
+}
+.kart-display {
+  position: relative;
+  height: clamp(330px, 54vh, 680px);
+  border-block: 1px solid #45474b;
+  background: radial-gradient(ellipse at 52% 36%, #fbf8f0, #d5d2c7 64%, #b2b4ab);
+}
+.kart-canvas,
+.kart-canvas canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+}
+.kart-canvas canvas {
+  cursor: grab;
+}
+.kart-canvas canvas:active {
+  cursor: grabbing;
+}
+.kart-feedback {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 12px;
+  padding: 16px;
+  background: #ddd9ce;
+  color: #25302b;
+}
+.kart-asset-loading {
+  display: none;
+}
+.kart-canvas[aria-busy="true"] + .kart-asset-loading {
+  display: grid;
+}
+.kart-feedback button {
+  padding: 6px 12px;
+  background: #24282b;
+  color: #fff;
+}
+.kart-stagefoot > div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.kart-stagefoot strong {
+  font-size: clamp(22px, 2.7vw, 36px);
+  letter-spacing: -0.04em;
+}
+.kart-number {
+  font: bold italic 21px system-ui;
+  color: var(--paint);
+}
+.kart-stagefoot small,
+.kart-panel h2 span,
+.kart-spec-title > span {
+  color: #b1b5b9;
+  font-size: 12px;
+}
+.kart-panel {
+  padding: 18px;
+}
+.kart-choice {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 18px;
+  font-size: 15px;
+  font-weight: 650;
+}
+.kart-choice select {
+  width: 100%;
+  min-width: 0;
+  font: inherit;
+  font-size: 14px;
+  color: #eceeee;
+  background: #25262a;
+  border: 1px solid #55585d;
+  border-radius: 5px;
+  padding: 8px;
+  color-scheme: dark;
+}
+.kart-stagefoot > div { flex-wrap: wrap; }
+.kart-panel h2 {
+  font-size: 15px;
+  margin: 0 0 13px;
+  font-weight: 650;
+}
+.kart-panel h2 span {
+  margin-left: 4px;
+}
+.kart-roster {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+}
+.kart-roster button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-align: left;
+  background: #25262a;
+  padding: 9px 6px;
+}
+.kart-roster button[aria-pressed="true"] {
+  border-color: var(--paint);
+  background: #303033;
+}
+.kart-roster i {
+  width: 6px;
+  height: 22px;
+  border-radius: 2px;
+  transform: skew(-10deg);
+  flex-shrink: 0;
+}
+.kart-roster span {
+  font-size: 13px;
+  font-weight: 650;
+}
+.kart-roster small {
+  display: block;
+  font-size: 11px;
+  color: #b4b8bc;
+  font-weight: 400;
+}
+.kart-spec-title {
+  margin-top: 20px;
+  border-top: 1px solid #393a3e;
+  padding-top: 18px;
+}
+.kart-spec-title h2 {
+  margin: 0;
+}
+.kart-specs {
+  margin: 12px 0 0;
+}
+.kart-specs > div,
+.kart-specs dd {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.kart-specs > div {
+  padding: 5px 0;
+}
+.kart-specs dt {
+  color: #c0c2c5;
+}
+.kart-specs dd {
+  margin: 0;
+  font:
+    11px ui-monospace,
+    monospace;
+}
+.kart-meter {
+  display: flex;
+  gap: 3px;
+}
+.kart-meter i {
+  width: 12px;
+  height: 5px;
+  transform: skew(-12deg);
+  background: #414349;
+}
+.kart-meter i[data-lit="true"] {
+  background: var(--paint);
+}
+@media (max-width: 960px) {
+  .kart-layout {
+    grid-template-columns: 1fr;
+  }
+  .kart-roster {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+@media (max-width: 580px) {
+  .kart-gallery {
+    padding: 16px 10px;
+  }
+  .kart-layout {
+    gap: 10px;
+  }
+  .kart-heading {
+    margin-bottom: 12px;
+  }
+  .kart-stagebar,
+  .kart-stagefoot {
+    padding: 8px;
+    flex-wrap: wrap;
+  }
+  .kart-stagebar button {
+    padding: 6px;
+  }
+  .kart-panel {
+    padding: 12px;
+  }
+  .kart-roster {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .kart-display {
+    height: clamp(280px, 42dvh, 420px);
+  }
+}

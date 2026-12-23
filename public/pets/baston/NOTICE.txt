@@ -1,0 +1,11 @@
+Baston Labatte — Castagne / Panthavma
+Source: https://castagneengine.com/builds/castagne-project-main.zip (Castagne v0.58)
+Project: https://github.com/panthavma/castagne
+Source model: castagne/assets/fighters/castagneur/Castagneur.dae
+Texture: castagne/assets/fighters/baston/model/CST_Base.png
+Original license notice: castagne/assets/LICENSE.md (included as UPSTREAM-LICENSE.md in the ZIP).
+Original fighter artwork and these adapted frames: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+Adaptation: rendered five original 3D animations to transparent side-view PNG sequences, sampled for the 6mm-workflow pet player. The combat stance is a held pose from B-BlockStand.
+
+Real-time model adaptation: original textured skinned meshes converted to glTF 2.0, with nine selected animation clips, resampled and deduplicated. The GLB and portrait are provided under CC BY-NC-SA 4.0 under the same attribution.

@@ -1,0 +1,13 @@
+KayKit - Character Pack: Skeletons 1.0 by Kay Lousberg
+https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Skeletons-1.0
+Source commit: 15b62b9bad122f72926c10fb14d622c73819fa54
+Original directory: addons/kaykit_character_pack_skeletons/Characters/gltf
+CC0 1.0 Universal. See LICENSE.txt.
+
+Four free characters: Skeleton_Minion, Skeleton_Warrior, Skeleton_Mage,
+Skeleton_Rogue. No paid EXTRA-tier characters are included.
+
+The showroom GLBs retain the original character meshes, clothing, embedded
+textures and skeleton, with Idle and Sit_Chair_Idle animations. Other clips
+were removed and unused data pruned with glTF Transform 4.5.1. No mesh or
+texture simplification was applied. Original files remain in the source repo.

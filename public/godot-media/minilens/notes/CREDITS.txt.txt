@@ -1,0 +1,20 @@
+Brought to you by:
+
+    Alket Rexhepi
+    Bojidar Marinov
+    Johannes Danneker
+    Rémi Verschelde
+
+    Obani
+    Calinou
+    est31
+    Kermer
+    adolson
+
+Special thanks to:
+    Snabisch (some of the music) http://opengameart.org/users/snabisch
+    Kenney (GUI and icons) http://opengameart.org/users/kenney
+
+For more informations, please visit
+http://kobuge-games.github.io/minilens
+https://github.com/KOBUGE-Games/minilens

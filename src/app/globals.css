@@ -26,6 +26,8 @@ code { font-family: "SFMono-Regular", Consolas, monospace; }
 .nav-caption { color: #72767e; font-size: 10px; margin: 28px 10px 11px; }
 .nav-item { display: flex; align-items: center; gap: 10px; min-height: 40px; padding: 10px 11px; border-radius: 5px; color: #9498a0; margin-bottom: 5px; }
 .nav-item.selected { background: #302820; color: #edb18c; }
+.sidebar nav { min-height: 0; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: #484b4b transparent; }
+.game-nav-index { font: 11px/18px monospace; text-align: center; width: 18px; color: #a5b9af; }
 .nav-count, .nav-item small { margin-left: auto; font-size: 10px; }
 .nav-count { padding: 2px 5px; background: #49382d; border-radius: 4px; }
 .sidebar-bottom { margin-top: auto; display: flex; align-items: center; justify-content: space-between; color: #777e84; padding: 15px 7px 0; border-top: 1px solid #2b2d30; }

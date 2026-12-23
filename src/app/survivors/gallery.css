@@ -1,0 +1,33 @@
+@font-face { font-family: SurvivorsTenderness; src: url("/survivors-assets/Font/tenderness.otf") format("opentype"); font-display: swap; }
+.sv-library { max-width: 1480px; margin: auto; padding: 36px 4% 48px; color: #e4e8e4; }
+.sv-title, .sv-title a, .sv-filename, .sv-index { display: flex; align-items: center; gap: 8px; }
+.sv-title { justify-content: space-between; flex-wrap: wrap; margin-bottom: 22px; }
+.sv-title small { color: #a2ccb1; font: 600 14px monospace; }
+.sv-title h1 { margin: 4px 0 0; font-size: 30px; }
+.sv-title a, .sv-library footer { color: #a7b3ac; font-size: 13px; }
+.sv-index { flex-wrap: wrap; border-block: 1px solid #373d3b; padding: 12px 0; gap: 8px 20px; }
+.sv-index a { font-size: 13px; }.sv-index b,.sv-library h2 small { color: #99b4a2; font: 12px monospace; }
+.sv-index a:hover,.sv-filename:hover,.sv-title a:hover { color: #adddba; }
+.sv-library section { margin-top: 30px; scroll-margin-top: 16px; }
+.sv-library h2 { font-size: 18px; margin: 0 0 12px; }
+.sv-library ul { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%,150px),1fr)); padding: 0; margin: 0; gap: 10px; }
+.sv-library li { min-width: 0; overflow: hidden; border: 1px solid #363b39; background: #202322; border-radius: 5px; }
+.sv-preview { position: relative; height: 108px; display: grid; place-items: center; background: repeating-conic-gradient(#282d2b 0 25%, #2e3331 0 50%) 0 0 / 16px 16px; }
+.sv-preview img { object-fit: contain; padding: 19px; image-rendering: pixelated; }
+.sv-sprite { width: 72px; height: 72px; image-rendering: pixelated; background-repeat: no-repeat; }
+.sv-walk { background-size: 144px 72px; animation: sv-walk .6s steps(2,end) infinite; }
+.sv-burst { background-size: 288px 288px; animation: sv-burst-x .32s steps(4,end) infinite, sv-burst-y 1.28s steps(4,end) infinite; }
+@keyframes sv-walk { to { background-position-x: -144px; } }
+@keyframes sv-burst-x { to { background-position-x: -288px; } }
+@keyframes sv-burst-y { to { background-position-y: -288px; } }
+@media (prefers-reduced-motion: reduce) { .sv-sprite { animation: none; } }
+.sv-font { font: 23px SurvivorsTenderness, sans-serif; text-align: center; }
+.sv-filename { justify-content: space-between; min-height: 38px; padding: 8px 10px; overflow-wrap: anywhere; font: 12px monospace; }
+.sv-filename svg { flex-shrink: 0; color: #92a498; }
+.sv-library .sv-audio { grid-template-columns: repeat(auto-fill, minmax(min(100%,240px),1fr)); }
+.sv-audio audio { display: block; width: 100%; height: 42px; padding: 6px 6px 0; }
+.sv-library footer { margin-top: 40px; overflow-wrap: anywhere; }
+@media (max-width: 640px) {
+  .sv-library { padding: 23px 12px 36px; }.sv-title h1 { font-size: 24px; }
+  .sv-library ul { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}

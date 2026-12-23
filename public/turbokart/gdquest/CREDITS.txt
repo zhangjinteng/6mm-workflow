@@ -1,0 +1,10 @@
+GDQuest 3D Characters — Sophia, GDBot, Gobot, Round Bat, Bee Bot, Beetle Bot
+Copyright GDQuest and contributors.
+Source: https://github.com/gdquest-demos/godot-4-3D-Characters/tree/e825f67326ee3b26fdd10becb04514548755a0fc
+Original GLB models and embedded textures are redistributed unchanged.
+Art license: CC BY-NC-SA 4.0 (attribution, non-commercial, share alike).
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+See LICENSE in this directory for the original terms.
+The showroom scales, positions and poses the characters at runtime.
+The accompanying eye PNGs come from the same revision of the GDQuest repository.
+The runtime adapts the original Godot scene's eye materials for Three.js.

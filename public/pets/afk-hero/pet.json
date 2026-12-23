@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "name": "AFK 少侠",
+  "facing": "right",
+  "animations": {
+    "idle": { "fps": 1, "frames": ["hero_idle_v2.png"] },
+    "move": { "fps": 8, "frames": ["hero_move_anim_01.png", "hero_move_anim_02.png", "hero_move_anim_03.png", "hero_move_anim_04.png", "hero_move_anim_05.png", "hero_move_anim_06.png"] },
+    "attack": { "fps": 6, "frames": ["hero_attack_anim_01.png", "hero_attack_anim_02.png", "hero_attack_anim_03.png", "hero_attack_anim_04.png"] },
+    "combat": { "fps": 1, "frames": ["hero_combat_pose_v2.png"] }
+  }
+}

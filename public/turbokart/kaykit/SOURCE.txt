@@ -1,0 +1,8 @@
+KayKit - Character Pack: Adventurers by Kay Lousberg (free GitHub edition 1.0)
+https://kaylousberg.itch.io/kaykit-adventurers
+https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0/tree/672074b73ba276876a19e8816ecdc5241817ab47/addons/kaykit_character_pack_adventures/Characters/gltf
+CC0 1.0 Universal. See LICENSE.txt.
+
+The showroom GLBs retain the original character meshes, clothing, embedded
+textures, rig, Idle and Sit_Chair_Idle. Handheld equipment and other clips
+were removed and unused data pruned with glTF Transform.

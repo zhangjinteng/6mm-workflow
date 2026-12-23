@@ -1,0 +1,92 @@
+[
+  {
+    "slug": "tetraforce",
+    "repo": "loudsmilestudios/TetraForce",
+    "rev": "e48e2f3a02dbea022df0f5326f82fe5b760fac81",
+    "name": "TetraForce",
+    "genre": "俯视角像素冒险",
+    "lead": "ui/main/Full_Logo_Sprite.png",
+    "rights": "仓库 MIT；贡献者见 contributors.txt。"
+  },
+  {
+    "slug": "tiny-crate",
+    "repo": "HarmonyHoney/tiny_crate",
+    "rev": "c9b835c46ac5a98cf2aaaa0ee824378af14ff003",
+    "name": "Tiny Crate",
+    "genre": "搬箱跳跃解谜",
+    "lead": "media/image/player.png",
+    "rights": "仓库采用 Unlicense。"
+  },
+  {
+    "slug": "tuxbuilder",
+    "repo": "Alzter/TuxBuilder",
+    "rev": "571d323d18adfcca96b94e50068d5a104750fe67",
+    "name": "TuxBuilder",
+    "genre": "雪原横版平台",
+    "lead": "EditorScreenshot.png",
+    "rights": "仓库 GPL-3.0；包含源自 SuperTux 的美术、音效与音乐。"
+  },
+  {
+    "slug": "dolphin-island-2",
+    "repo": "janmarcano/Dolphin-Island-2",
+    "rev": "bfae277262e521bf14d4d79227025d85e8537638",
+    "name": "Dolphin Island 2",
+    "genre": "海岛像素动作",
+    "lead": "images/aisha.png",
+    "rights": "仓库 MIT；署名 Jan Marcano、James T.。"
+  },
+  {
+    "slug": "minilens",
+    "repo": "KOBUGE-Games/minilens",
+    "rev": "1a8907dee324b532f0409aa6c3060525911e68e5",
+    "name": "Minilens",
+    "genre": "机器人废土解谜",
+    "lead": "gfx/Player/player1.png",
+    "rights": "仓库 GPL-3.0 或更新版本；声音与音乐 CC BY-SA 4.0，作者见署名文件。"
+  },
+  {
+    "slug": "source-of-mana",
+    "repo": "sourceofmana/sourceofmana",
+    "rev": "14af69cbf069854c32a6d711f66ee923ae4c7b1c",
+    "name": "Source of Mana",
+    "genre": "奇幻像素角色扮演",
+    "lead": "data/press/readme/combat.png",
+    "rights": "美术与设计 CC BY-SA 4.0；各文件作者与例外见 LICENSE.md。"
+  },
+  {
+    "slug": "flappy-race",
+    "repo": "Jibby-Games/Flappy-Race",
+    "rev": "1bbcbcaf5697563ef30bb5f6a5a20bc7ac13d2b9",
+    "name": "Flappy Race",
+    "genre": "多人飞行竞速",
+    "lead": "client/world/player/flappo.png",
+    "rights": "美术默认 CC BY 4.0；部分图片、音乐和音效例外，详见 README.md。"
+  },
+  {
+    "slug": "supertuxworld",
+    "repo": "studiobool/SuperTuxWorld",
+    "rev": "dfdd398aea2e6602c100069d959151c7249332c2",
+    "name": "SuperTuxWorld",
+    "genre": "立体平台冒险",
+    "lead": "images/walk_sheet_cutout.png",
+    "rights": "仓库 GPL-3.0；含 SuperTux 素材。"
+  },
+  {
+    "slug": "match3-pets",
+    "repo": "immane/match3-pets",
+    "rev": "aa84fd8a264f847e8b0df64a4ed6d8468ca8d3a5",
+    "name": "Match3 Pets",
+    "genre": "宠物收集与三消",
+    "lead": "assets/textures/pets/cat_1_sheet.png",
+    "rights": "仓库 MIT；美术与音效说明见 README.md。"
+  },
+  {
+    "slug": "hollowmere",
+    "repo": "robintrepte/hollowmere.tretu.de",
+    "rev": "a7a8e5addd61af5cfbebe254bb1895394c2e9043",
+    "name": "Hollowmere",
+    "genre": "农场经营与伙伴收集",
+    "lead": "store/screenshots/01_farm_summer.png",
+    "rights": "仓库 MIT；署名 Robin Trepte。"
+  }
+]

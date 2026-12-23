@@ -1,0 +1,6 @@
+.asset-action-group{width:100%;min-width:0;padding-block:8px;color:#e8eeeb;font-size:14px}
+.asset-action-list{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;max-height:16rem;overflow:auto;padding:3px}
+.asset-action-list button{font:inherit;cursor:pointer;min-height:34px;border:1px solid #48504e;border-radius:4px;color:#ced9d5;background:transparent;padding:4px 10px}
+.asset-action-list button:hover,.asset-action-list button:focus-visible{border-color:#abdccd}
+.asset-action-list button[aria-pressed=true]{background:#273b36;color:#b6ebdd;border-color:#9dcdbc}
+@media(pointer:coarse){.asset-action-list button{min-height:44px}}

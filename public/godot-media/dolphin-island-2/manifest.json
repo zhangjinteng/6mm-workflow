@@ -1,0 +1,40 @@
+{
+  "repo": "janmarcano/Dolphin-Island-2",
+  "revision": "bfae277262e521bf14d4d79227025d85e8537638",
+  "files": [
+    "images/aisha.png",
+    "icon.png",
+    "images/aishaface.png",
+    "images/barfill.png",
+    "images/bosshpbar.png",
+    "images/bosshpframe.png",
+    "images/classmates.png",
+    "images/dummy.png",
+    "images/effects.png",
+    "images/effects2.png",
+    "images/hubbg1.png",
+    "images/hubbg2.png",
+    "images/hubbg3.png",
+    "images/lifeforceorb.png",
+    "images/mobsheet.png",
+    "images/runner.png",
+    "images/signpost.png",
+    "images/small_objects.png",
+    "images/snowbg1.png",
+    "images/snowbg2.png",
+    "images/snowbg3.png",
+    "images/statusframe.png",
+    "images/textbox.png",
+    "images/tileset.png",
+    "images/title.png",
+    "images/umbrattacks.png",
+    "sounds/snow.ogg",
+    "sounds/undine.ogg"
+  ],
+  "notices": [
+    {
+      "path": "LICENSE",
+      "file": "notes/LICENSE.txt"
+    }
+  ]
+}

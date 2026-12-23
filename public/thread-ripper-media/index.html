@@ -1,0 +1,7 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#080808"><title>断线者</title>
+<style>html,body{margin:0;background:#080808;color:white}#error{position:fixed;inset:0;z-index:2147483647;display:grid;place-content:center;padding:2rem;background:#101012;font:17px/1.8 system-ui}#error[hidden]{display:none}#error button{justify-self:start;font:inherit}</style></head>
+<body><noscript>请开启 JavaScript 后进入游戏。</noscript><div id="error" hidden role="alert"><p></p><button onclick="location.reload()">重新加载</button></div>
+<script type="module">
+try{await import('./game.mjs')}catch(e){console.error(e);let box=document.querySelector('#error');box.hidden=false;box.querySelector('p').textContent='游戏未能启动。请使用本地试玩地址打开，并确认浏览器已启用 WebGL 2 和硬件加速。'}
+</script></body></html>
